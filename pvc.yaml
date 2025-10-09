@@ -3,7 +3,6 @@ kind: PersistentVolumeClaim
 metadata:
   name: web-demo-pvc
 spec:
-  storageClassName: nfs-csi
   accessModes:
     - ReadWriteOnce
   resources:
